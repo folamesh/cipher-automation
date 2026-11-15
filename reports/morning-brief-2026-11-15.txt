@@ -1,0 +1,37 @@
+CIPHER MORNING BRIEF — Sunday, November 15, 2026
+Generated: 2026-11-15 12:04 UTC
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🎯 TODAY'S ONE PRIORITY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+JOB SEARCH — Submit at least 2 new applications today.
+You have 1 app in (GSK, Mar 30) but the pipeline needs more. 
+Sunday is a great day to research, prep cover letters, and queue applications.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📋 PROJECT STATUS OVERVIEW
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+• Job Search      → 🔴 1 app only (GSK, Mar 30) — needs volume
+• Video Pipeline  → 🟡 Waiting on voice + social + Amazon integration
+• MT5             → 🟡 Oracle VM ready, SSH access pending
+• Automation      → 🟡 Core built, needs voice/social/Amazon
+• Cashew Nuts     → 🟢 Early stage — monitoring
+• iOS App         → 🔴 Stalled — needs a decision: restart or shelve?
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💡 MOTIVATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+"You don't have to be great to start, but you have to start to be great."
+Every application, every line of code, every step forward compounds. 
+The systems you're building now are the foundation — keep stacking.
+
+Have a focused and productive Sunday!
+— Cipher
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+⚠️  DELIVERY NOTE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Telegram and email delivery failed: cloud execution environment's egress 
+proxy blocks connections to api.telegram.org and server355.web-hosting.com.
+Brief saved here for reference. Consider running automation from Pi ARM64 
+where outbound connections are unrestricted.
