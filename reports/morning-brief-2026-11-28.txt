@@ -1,0 +1,35 @@
+CIPHER MORNING BRIEF — Saturday, November 28, 2026
+Generated: 2026-11-28 UTC
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🎯 TODAY'S ONE PRIORITY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+iOS APP — Make the call: restart or shelve it?
+It's been stalled long enough. Use this Saturday to sit down for 30 minutes,
+review where it got stuck, and make a firm decision. If restarting: define
+the smallest possible MVP scope and pick a date to ship. If shelving: document
+why so you can revisit it clearly. Either outcome moves you forward —
+limbo is the only losing position.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📋 PROJECT STATUS OVERVIEW
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+• Job Search      → 🔴 1 app only (GSK, Mar 30) — volume needed
+• Video Pipeline  → 🟡 Waiting on voice + social + Amazon integration
+• MT5             → 🟡 Oracle VM ready, SSH access still pending
+• Automation      → 🟡 Core built, needs voice/social/Amazon
+• Cashew Nuts     → 🟢 Early stage — monitoring
+• iOS App         → 🔴 Stalled — TODAY: decide restart vs shelve
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💡 MOTIVATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+"A good plan executed now is better than a perfect plan executed next week."
+— George Patton
+
+You're building serious infrastructure across multiple fronts simultaneously.
+The bottleneck isn't capacity — it's decisions deferred. Pick one today,
+make the call, and watch the other dominoes start to fall.
+
+Have a sharp and decisive Saturday!
+— Cipher
